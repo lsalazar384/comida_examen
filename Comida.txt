@@ -2,3 +2,7 @@ Japon food:
 	Sushi
 	Ramen
 	Sake
+China Food:
+	Chaofan
+	Dumplings
+	Dim Sum
