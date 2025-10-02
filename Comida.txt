@@ -1,4 +1,9 @@
-Comida de mexicana:
+Comida mexicana:
 	Pozole
 	Tamales
 	Tacos
+
+Comida estado-unidense:
+	Pancakes
+	Hamburguesa
+	Alitas Buffalo
