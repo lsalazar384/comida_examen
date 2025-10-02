@@ -6,3 +6,7 @@ China Food:
 	Chaofan
 	Dumplings
 	Dim Sum
+Singapore Food:
+	Bak Kut Teh
+	Xing Zhou Mei Fun
+	Hokkien Mee
