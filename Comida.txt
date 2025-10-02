@@ -12,3 +12,8 @@ Comida peruana:
 	Ceviche peruano
 	Lomo Saltado
 	Sopa Criolla
+
+Comida brasileña:
+	Coxinhas
+	Empada
+	Bobo de Camarao
