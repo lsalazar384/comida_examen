@@ -10,3 +10,7 @@ Singapore Food:
 	Bak Kut Teh
 	Xing Zhou Mei Fun
 	Hokkien Mee
+Corean Food:
+	Kimchi
+	Bulgogi
+	Bibimbap
