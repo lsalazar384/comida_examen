@@ -17,3 +17,8 @@ Comida brasileña:
 	Coxinhas
 	Empada
 	Bobo de Camarao
+
+Comida argentina:
+	choripán
+	asado argentino
+	Locro
