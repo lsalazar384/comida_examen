@@ -7,3 +7,8 @@ Comida estado-unidense:
 	Pancakes
 	Hamburguesa
 	Alitas Buffalo
+
+Comida peruana:
+	Ceviche peruano
+	Lomo Saltado
+	Sopa Criolla
